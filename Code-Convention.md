@@ -23,9 +23,9 @@ player-controller.cpp
 game-manager.h
 ```
 
-2️⃣ 함수 규칙
+## 2️⃣ 함수 규칙
 
-함수 정의 시 중괄호는 개행 후 작성
+- 함수 정의 시 중괄호는 개행 후 작성
 ```c
 void update_player()
 {
@@ -33,7 +33,7 @@ void update_player()
 }
 ```
 
-3️⃣ 반복문 (for / while)
+## 3️⃣ 반복문 (for / while)
 - 반복문용 지역 변수는 for문의 첫 번째 괄호 내부에서 선언
 - while보다 for문 사용을 우선
 - 후위 증가(i++)보다 전위 증가(++i) 사용
@@ -44,7 +44,7 @@ for (int i = 0; i < count; ++i)
     // ...
 }
 ```
-4️⃣ 조건문 (if)
+## 4️⃣ 조건문 (if)
 
 - 조건이 1개인 경우 삼항 연산자 사용 가능
 ```c
