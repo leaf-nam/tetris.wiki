@@ -17,10 +17,10 @@ class PlayerController;
 class GameManager;
 ```
 
-- 파일명: kebab-case
+- 파일명: snake_case
 ```c
-player-controller.cpp
-game-manager.h
+player_controller.cpp
+game_manager.h
 ```
 
 ## 2️⃣ 함수 규칙
