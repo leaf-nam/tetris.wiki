@@ -1,120 +1,80 @@
 # 📂 디렉토리 구조
-## 🔹 core
-- 게임 전체 흐름 관리
-- 게임 상태(진행, 종료, 일시정지)
-- 타이머, 프레임 관리
 
-## 🔹 board
+## api
+- core에서 사용하고 platform에서 구현하는 인터페이스(추상 클래스) 모음
 
+### 🔹 input_handler
+- 사용자 입력을 받는 API
+
+### 🔹 renderer
+- 보드, 테트로미노, 기타 UI를 그리는 API
+
+### 🔹 network
+- 외부 통신 API
+
+## core
+- 게임로직 구현
+
+### 🔹 engine
+- 전체 게임 흐름을 관리하는 엔진
+
+### 🔹 board
 - 테트리스 판(맵)
 - 충돌 판정
 - 라인 삭제 로직
 
-## 🔹 block
-
+### 🔹 tetromino
 - 테트로미노 블록 정의
 - 회전 로직
 - 블록 타입(I, O, T, L, J, S, Z)
 
-## 🔹 input
+### 🔹 game_rule
+- 게임 전체 흐름 관리
+- 게임별 로직 통합 관리
 
-- 키보드 입력 처리
-- 키 매핑
+### 🔹 util
+- 기타 필요한 유틸성 클래스 관리
 
-## 🔹 render
+## platform
+- 각 플랫폼별 구현 코드
 
-- 콘솔 / SDL / SFML 렌더링 분리
-- 화면 출력 책임만 담당
+### 🔹 linux
+- 리눅스 터미널 구현
 
-## 🔹 system
+### 🔹 window
+- 윈도우 터미널 구현
 
-- 설정값
-- 로그
-- 플랫폼 의존 코드
-
-## 🔹 util
-- 랜덤
-- 공용 헬퍼 함수
+### 🔹 wpf
+- WPF(윈도우 UI) 구현
 
 ## 디렉터리 구조 예시
 ```
-tetris/
-├─ CMakeLists.txt
-├─ README.md
-├─ docs/
-│  ├─ convention.md
-│  ├─ architecture.md
-│  └─ game-rules.md
-│
-├─ assets/
-│  ├─ sounds/
-│  │  ├─ move.wav
-│  │  ├─ rotate.wav
-│  │  └─ clear.wav
-│  └─ data/
-│     └─ ranking.dat
-│
-├─ include/
-│  └─ tetris/
-│     ├─ core/
-│     │  ├─ game.h
-│     │  ├─ game_state.h
-│     │  └─ timer.h
-│     │
-│     ├─ board/
-│     │  ├─ board.h
-│     │  └─ cell.h
-│     │
-│     ├─ block/
-│     │  ├─ block.h
-│     │  └─ block_type.h
-│     │
-│     ├─ input/
-│     │  └─ input_handler.h
-│     │
-│     ├─ render/
-│     │  └─ renderer.h
-│     │
-│     ├─ system/
-│     │  ├─ config.h
-│     │  └─ logger.h
-│     │
-│     └─ util/
-│        └─ random.h
-│
-├─ src/
-│  ├─ main.cpp
-│  │
-│  ├─ core/
-│  │  ├─ game.cpp
-│  │  ├─ game_state.cpp
-│  │  └─ timer.cpp
-│  │
-│  ├─ board/
-│  │  ├─ board.cpp
-│  │  └─ cell.cpp
-│  │
-│  ├─ block/
-│  │  ├─ block.cpp
-│  │  └─ block_type.cpp
-│  │
-│  ├─ input/
-│  │  └─ input_handler.cpp
-│  │
-│  ├─ render/
-│  │  └─ renderer.cpp
-│  │
-│  ├─ system/
-│  │  ├─ config.cpp
-│  │  └─ logger.cpp
-│  │
-│  └─ util/
-│     └─ random.cpp
-│
-├─ tests/
-│  ├─ board_test.cpp
-│  ├─ block_test.cpp
-│  └─ game_test.cpp
-│
-└─ build/
+tetris
+├── api
+├── core
+│   ├── include
+│   │   ├── board
+│   │   ├── engine
+│   │   ├── game_rule
+│   │   ├── tetromino
+│   │   └── util
+│   └── source
+│       ├── board
+│       ├── engine
+│       ├── game_rule
+│       ├── tetris
+│       ├── tetromino
+│       └── util
+├── platform
+│   ├── window
+│   │   ├── include
+│   │   ├── source
+│   │   └── tetris
+│   ├── linux
+│   │   ├── include
+│   │   ├── source
+│   │   └── tetris
+│   └── wpf
+│       ├── render
+│       └── wpf_dll
 ```
