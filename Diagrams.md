@@ -3,7 +3,7 @@
 ## Architecture
 <img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/cf0b502b-f6ac-4dee-b0b2-a8581f687dd3" />
 
-## 클래스 다이어그램
+## Class Diagram
 ### 엔진
 <img width="1200" height="600" alt="엔진(코어) 이미지" src="https://github.com/user-attachments/assets/8a0c3d7c-4960-42bf-9f2f-831fcfdd5666" />
 
@@ -29,7 +29,7 @@
 <img width="500" height="400" alt="인풋팩토리 이미지" src="https://github.com/user-attachments/assets/b8f70086-520d-4350-aa16-6af3b277b073" />
 </p>
 
-## 시퀀스 다이어그램
+## Sequence Diagram
 ### 엔진(솔로)
 <p align="center">
 <img width="700" height="1400" alt="엔진(솔로) 시퀀스 다이어그램 이미지" src="https://github.com/user-attachments/assets/8925f82a-f9bb-49a0-8910-4a55897b5c04" />
