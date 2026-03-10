@@ -1,7 +1,7 @@
 # 다이어그램
 
 ## Architecture
-<img width="1671" height="878" alt="image" src="https://github.com/user-attachments/assets/cf0b502b-f6ac-4dee-b0b2-a8581f687dd3" />
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/cf0b502b-f6ac-4dee-b0b2-a8581f687dd3" />
 
 ## 클래스 다이어그램
 ### 엔진
