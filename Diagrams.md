@@ -28,7 +28,7 @@
 <img width="500" height="400" alt="인풋팩토리 이미지" src="https://github.com/user-attachments/assets/b8f70086-520d-4350-aa16-6af3b277b073" />
 </p>
 
-## 🔄 Sequence Diagram
+## 📨 Sequence Diagram
 ### 1️⃣ 엔진(솔로)
 <p align="center">
 <img width="700" height="1400" alt="엔진(솔로) 시퀀스 다이어그램 이미지" src="https://github.com/user-attachments/assets/8925f82a-f9bb-49a0-8910-4a55897b5c04" />
